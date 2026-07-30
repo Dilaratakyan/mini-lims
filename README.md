@@ -19,8 +19,7 @@ birleştirmeyi amaçlayan bir portföy çalışmasıdır. Gerçek laboratuvar i�
 
 ## 🖥️ Ekran Görüntüleri
 
-*(Buraya uygulamayı çalıştırdıktan sonra aldığınız ekran görüntülerini ekleyin —
-işverenler kodu çalıştırmadan önce görsel bir önizleme görmeyi tercih eder.)*
+*
 
 ## 🚀 Kurulum ve Çalıştırma
 
