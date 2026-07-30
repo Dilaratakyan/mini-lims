@@ -1,0 +1,9 @@
+Well,Type,Concentration,Absorbance
+A1,Standard,0,0.045
+A2,Standard,12.5,0.210
+A3,Standard,25,0.375
+A4,Standard,50,0.680
+A5,Standard,100,1.320
+B1,Unknown,,0.290
+B2,Unknown,,0.550
+B3,Unknown,,0.890

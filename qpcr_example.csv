@@ -1,0 +1,13 @@
+Sample,Group,Gene,Ct
+S1,Control,GAPDH,18.1
+S1,Control,GeneX,24.3
+S2,Control,GAPDH,18.3
+S2,Control,GeneX,24.6
+S3,Control,GAPDH,18.0
+S3,Control,GeneX,24.4
+S4,Treatment,GAPDH,18.4
+S4,Treatment,GeneX,21.0
+S5,Treatment,GAPDH,18.2
+S5,Treatment,GeneX,20.8
+S6,Treatment,GAPDH,18.5
+S6,Treatment,GeneX,21.3
