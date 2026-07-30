@@ -1,5 +1,5 @@
 # 🧬 Mini-LIMS — Moleküler Biyoloji Laboratuvarı için Hafif Veri Yönetim Sistemi
-
+https://labsolution.streamlit.app/
 Moleküler biyoloji laboratuvarlarının günlük ihtiyaç duyduğu üç işlevi tek bir web
 uygulamasında birleştiren, Python/Streamlit ile geliştirilmiş açık kaynaklı bir araç:
 
